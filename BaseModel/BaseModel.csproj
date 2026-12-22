@@ -9,6 +9,7 @@
 		<PackageReference Include="Bogus" Version="35.6.5" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.16" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" PrivateAssets="all" />
+		<PackageReference Include="Microsoft.Extensions.Options" Version="11.0.1" />
 	</ItemGroup>
 
 </Project>
