@@ -10,7 +10,8 @@ on:
   workflow_dispatch:
   schedule:
     # Mondays 05:30 UTC. New security advisories appear without a commit in this repository, and
-    # the build treats them as errors. The weekly run finds out before a visitor does.
+    # the build treats them as errors. The weekly run finds out before a visitor does. GitHub
+    # disables the schedule after 60 days without repository activity.
     - cron: "30 5 * * 1"
 
 env:
