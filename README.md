@@ -249,9 +249,10 @@ jedem Pull Request, von schnell nach langsam: Build (Warnungen sind Fehler), Ser
 Abdeckungsgrenze, Browser-Tests. Screenshots und Traces fehlgeschlagener Browser-Tests werden als
 Artefakt aufbewahrt.
 
-Dazu kommt ein wöchentlicher Lauf: Neue Sicherheitslücken in Paketen werden ohne eigenen Commit
-bekannt und lassen den Build fehlschlagen. GitHub pausiert den Zeitplan, wenn im Repository
-60 Tage lang nichts passiert. Paket-Updates schlägt Dependabot einmal im Monat vor.
+[`weekly.yml`](.github/workflows/weekly.yml) startet dieselben Prüfungen einmal pro Woche: Neue
+Sicherheitslücken in Paketen werden ohne eigenen Commit bekannt und lassen den Build
+fehlschlagen. GitHub pausiert diesen Zeitplan, wenn im Repository 60 Tage lang nichts passiert.
+Paket-Updates schlägt Dependabot einmal im Monat vor.
 
 ---
 
@@ -280,7 +281,7 @@ InventoryManager/
 │   ├── AppFixture.cs                  startet Anwendung und Browser
 │   ├── Pages/                         Page Objects
 │   └── *Tests.cs
-└── .github/workflows/ci.yml
+└── .github/workflows/                 ci.yml, weekly.yml
 ```
 
 ---
