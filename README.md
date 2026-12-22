@@ -244,8 +244,8 @@ Die Anwendung wendet offene Migrationen beim Start an.
 
 ## CI
 
-[`.github/workflows/ci.yml`](.github/workflows/ci.yml) läuft bei jedem Push auf `main` und bei
-jedem Pull Request, von schnell nach langsam: Build (Warnungen sind Fehler), Service-Tests, Abdeckungsgrenze,
+[`.github/workflows/ci.yml`](.github/workflows/ci.yml) läuft bei jedem Push auf `main`, bei
+jedem Pull Request und einmal pro Woche, von schnell nach langsam: Build (Warnungen sind Fehler), Service-Tests, Abdeckungsgrenze,
 Browser-Tests. Screenshots und Traces fehlgeschlagener Browser-Tests werden als Artefakt
 aufbewahrt.
 
